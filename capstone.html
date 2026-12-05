@@ -10,23 +10,41 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-
-
 <body>
-
     <header>
         <h1>STEM Capstone</h1>
-
-        <p>
-            This page will update as I complete more and more of my project.
-        </p>
-
+        <p>This page will update as I complete more and more of my project.</p>
         <a href="index.html">← Back to Home</a>
     </header>
 
-    <main>
-        <!-- Projects will go here later -->
+    <main class="project-entry">
+        <section class="project-entry">
+            <div class="project-image project-carousel">
+                <img src="images/capcp11.png"
+                    alt="Assembly drawing" class="carousel-slide active">
+                <img src="images/capcp12.png"
+                    alt="Distal phalange piece" class="carousel-slide">
+                <img src="images/capcp13.png"
+                    alt="Middle phalange piece" class="carousel-slide">
+                <img src="images/capcp14.png"
+                    alt="Metacarpal phalange piece" class="carousel-slide">
+                <img src="images/capcp15.png"
+                    alt="Phalange hinges" class="carousel-slide">
+                <button class="carousel-arrow prev" type="button" aria-label="Previous image"> &#10094; </button>
+                <button class="carousel-arrow next" type="button" aria-label="Next image"> &#10095; </button>
+            </div>
+
+            <div class="project-description">
+                <h2>Progress Check 1</h2>
+                <p>
+                First step was to create the 3D models of the fingers, so I worked it out in Autodesk Inventor with basic/eyeballed measurements. Then I refined the models after comparing the dimensions to real life.
+                Then I created technical drawings to display how it is put together, and the dimensions of each piece. This will just be used for documentation of the model, and next I'll work on a physical prototype
+                of this part.
+                </p>
+            </div>
+        </section>
     </main>
-<script src="js/lightbox.js"></script>
+
+    <script src="js/lightbox.js"></script>
 </body>
 </html>
